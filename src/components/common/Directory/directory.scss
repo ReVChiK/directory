@@ -1,0 +1,82 @@
+@use "@SASS/mixins/flex";
+@use "@SASS/mixins/fonts";
+@use "@SASS/root/root";
+
+.directory {
+  min-height: 85lvh;
+}
+
+.directory__container {
+  padding-top: 48px;
+}
+
+.directory__head {
+  @include flex.flex(space-between, end, true);
+}
+
+.directory__title {
+  @include fonts.RobotSlab(500);
+  font-size: var(--directory-large-size);
+  line-height: var(--directory-large-lineHeight);
+  color: var(--directory-base-color);
+}
+
+.directory__description {
+  font-size: var(--directory-base-size);
+  line-height: var(--directory-base-lineHeight);
+  color: var(--directory-link-color);
+  margin-top: 8px;
+}
+
+.directory__search {
+  position: relative;
+}
+
+.directory__search-image {
+  position: absolute;
+  top: 11px;
+  left: 12px;
+}
+
+.directory__search-input {
+  outline: none;
+  width: 100%;
+  font-size: var(--directory-small-size);
+  color: var(--directory-link-color);
+  padding: 11px 12px 11px 41px;
+  border: 1px solid var(--directory-border-color);
+  border-radius: 4px;
+  background-color: var(--directory-light-bg);
+  box-sizing: border-box;
+}
+
+.directory__error {
+  font-size: var(--directory-big-size);
+  line-height: var(--directory-big-lineHeight);
+  color: var(--directory-link-color);
+  text-align: center;
+}
+
+@media screen and (max-width: 992px) {
+  .directory__aside {
+    max-width: 425px;
+  }
+}
+
+@media screen and (max-width: 680px) {
+  .directory__aside {
+    max-width: 325px;
+  }
+}
+
+@media screen and (max-width: 630px) {
+  .directory__head {
+    flex-direction: column;
+    align-items: normal;
+  }
+
+  .directory__aside {
+    max-width: 100%;
+    margin-bottom: 16px;
+  }
+}

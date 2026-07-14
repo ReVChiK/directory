@@ -1,0 +1,64 @@
+@use "@SASS/mixins/flex";
+@use "@SASS/mixins/fonts";
+@use "@SASS/root/root";
+
+.directory__card {
+  @include flex.flex(unset, unset, true);
+  max-width: 310px;
+  border: 1px solid var(--directory-border-color);
+  border-radius: 4px;
+  padding: 25px;
+  background-color: var(--directory-light-bg);
+}
+
+.directory__image {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.directory__information {
+  margin-left: 16px;
+}
+
+.directory__name {
+  @include fonts.RobotSlab(500);
+  font-size: var(--directory-big-size);
+  line-height: var(--directory-big-lineHeight);
+  color: var(--directory-base-color);
+  text-decoration: none;
+  transition: text-decoration 0.3s ease;
+  &:hover {
+    text-decoration-line: underline;
+    text-underline-offset: 4px;
+  }
+}
+
+.directory__post {
+  font-size: var(--directory-small-size);
+  line-height: var(--directory-small-lineHeight);
+  color: var(--directory-secondary-color);
+  margin-top: 4px;
+}
+
+.directory__address {
+  @include flex.flex(none, center, true);
+  margin-top: 8px;
+}
+
+.directory__address-text {
+  font-size: var(--directory-minimal-size);
+  line-height: var(--directory-minimal-lineHeight);
+  color: var(--directory-link-color);
+  margin-left: 4px;
+}
+
+@media screen and (max-width: 630px) {
+  .directory__card {
+    max-width: 100%;
+    &:nth-last-child(n + 2) {
+      margin-bottom: 24px;
+    }
+  }
+}

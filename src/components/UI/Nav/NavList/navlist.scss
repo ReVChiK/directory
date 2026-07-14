@@ -1,0 +1,5 @@
+@use "@SASS/mixins/flex";
+
+.nav__list {
+  @include flex.flex(none, center, false);
+}

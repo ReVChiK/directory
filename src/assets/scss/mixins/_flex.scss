@@ -1,0 +1,10 @@
+@mixin flex($justify, $align, $isAlign) {
+  @if $isAlign {
+    display: flex;
+    justify-content: $justify;
+    align-items: $align;
+  } @else {
+    display: flex;
+    align-items: $align;
+  }
+}

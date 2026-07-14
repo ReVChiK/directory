@@ -1,0 +1,20 @@
+@use "@SASS/mixins/fonts";
+@use "@SASS/root/root";
+
+.nav__list-item {
+  &:nth-last-child(n + 2) {
+    margin-right: 24px;
+  }
+}
+
+.nav__list-link {
+  @include fonts.Inter(500);
+  font-size: var(--directory-small-size);
+  line-height: var(--directory-small-lineHeight);
+  color: var(--directory-link-color);
+  text-decoration: none;
+  transition: color 0.3s ease;
+  &:hover {
+    color: var(--directory-hover-color);
+  }
+}

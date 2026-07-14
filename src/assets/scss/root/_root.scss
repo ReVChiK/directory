@@ -1,0 +1,30 @@
+:root {
+  // container
+  --directory-base-container: 976px;
+  --directory-medium-container: 768px;
+  // bg-color
+  --directory-base-bg: #faf9f6;
+  --directory-light-bg: #ffffff;
+  --directory-dark-bg: #1c1917;
+  // color
+  --directory-base-color: #1c1917;
+  --directory-secondary-color: #44403c;
+  --directory-link-color: #78716c;
+  --directory-border-color: #d6d3d1;
+
+  --directory-hover-color: #1c1917;
+  // size
+  --directory-large-size: 36px;
+  --directory-big-size: 18px;
+  --directory-medium-size: 20px;
+  --directory-base-size: 16px;
+  --directory-small-size: 14px;
+  --directory-minimal-size: 12px;
+
+  --directory-large-lineHeight: 40px;
+  --directory-big-lineHeight: 28px;
+  --directory-medium-lineHeight: 26px;
+  --directory-base-lineHeight: 24px;
+  --directory-small-lineHeight: 20px;
+  --directory-minimal-lineHeight: 16px;
+}

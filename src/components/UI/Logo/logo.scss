@@ -1,0 +1,26 @@
+@use "@SASS/mixins/flex";
+@use "@SASS/root/root";
+@use "@SASS/mixins/fonts";
+
+.header__logo-link {
+  @include flex.flex(none, center, false);
+  text-decoration: none;
+}
+
+.header__logo-image {
+  padding: 8px;
+  border-radius: 4px;
+  background-color: var(--directory-dark-bg);
+}
+
+.header__logo-title {
+  @include fonts.RobotSlab(500);
+  font-size: 18px;
+  line-height: 28px;
+  color: var(--directory-base-color);
+  margin-left: 8px;
+  transition: opacity 0.3s ease;
+  &:hover {
+    opacity: 0.7;
+  }
+}
