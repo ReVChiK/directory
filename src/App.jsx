@@ -9,7 +9,7 @@ function App() {
       <Routes>
         <Route path="/" element={<Main />} />
         <Route path="/user/:id" element={<User />} />
-        <Route path="*" element={<>404</>} />
+        <Route path="*" element={<Main />} />
       </Routes>
     </BrowserRouter>
   );

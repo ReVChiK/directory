@@ -2,6 +2,7 @@
   "name": "directory",
   "private": true,
   "version": "0.0.0",
+  "homepage": "https://ReVChiK.github.io/directory",
   "type": "module",
   "scripts": {
     "dev": "vite",
