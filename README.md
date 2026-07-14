@@ -57,7 +57,11 @@ CREATE TABLE IF NOT EXISTS your_table_name(
 
 ## 🔧 Настройка Backend
 
-### 1. Установка зависимостей
+### 1. Ссылка на API
+
+https://github.com/ReVChiK/directory-api
+
+### 2. Установка зависимостей
 
 ```bash
 cd directory-api
